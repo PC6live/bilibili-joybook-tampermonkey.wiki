@@ -1,1 +1,1 @@
-Welcome to the joybook-tampermonkey wiki!
+> * [白嫖模块](https://github.com/PC6live/bilibili-joybook-tampermonkey/wiki/%E4%BD%BF%E7%94%A8)
